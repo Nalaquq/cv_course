@@ -1,0 +1,24 @@
+# Generated slide outputs (rebuild by running scripts/)
+demo_photos/
+scripts/demo_photos/
+
+# Large lecture decks (several exceed GitHub's 100 MB limit)
+Lectures/
+
+# Copyrighted readings
+PDF Readings/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Local tool settings
+.claude/settings.local.json
+
+# OS cruft
+.DS_Store
+Thumbs.db
+*:Zone.Identifier

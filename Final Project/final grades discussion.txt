@@ -1,0 +1,36 @@
+﻿This course is project-based learning rooted in contract-style grading. After reviewing the options available between written exam, oral exams, presentations, and multimedia portfolios the class has decided to evaluate final project performance in the following manner: 
+
+
+10 percent of the overall grade in the class will be based on a Pass/Fail (7-10 min) presentation where each student must articulate: 
+
+
+* What the problem statement was. 
+* Why they were interested in solving it. 
+* How they broke the problem into a series of tasks, steps, or pipeline. 
+* Explain which tasks were successful. 
+* What didn’t work and what was difficult. What skills were too specialized? 
+* Discuss any other approaches or literature you found along the way. 
+* Explain any pivots they had to make. 
+* What would be their recommendations for solving this? 
+* What do you still need to complete. 
+Exit Interview (oral exam): (5%)
+* This is a progress check in based on feedback from the final presentation. We will meet and make any final tweaks for your report. 
+Final Written/Multimedia Report: (@ 20%)
+* An in-depth report based on the presentation and your progress this semester. 
+* Why this was an interesting problem set. 
+* Who else is working in this space (lit review)
+* What the problem statement was. 
+* Why they were interested in solving it. 
+* How they broke the problem into a series of tasks, steps, or pipeline. 
+* Explain which tasks were successful. 
+* What didn’t work and what was difficult. What skills were too specialized? 
+* Discuss any other approaches or literature you found along the way. 
+* Explain any pivots they had to make. 
+* What would be their recommendations for solving this? 
+* How you decided to tackle to problem (methodology). 
+* What were the steps/pipeline you employed? 
+* What were your results? 
+* What failed? Limitations? Pivots
+* What are your recommendations? 
+* Where are you storing your project outcomes? 
+* What was the relation to course content?
