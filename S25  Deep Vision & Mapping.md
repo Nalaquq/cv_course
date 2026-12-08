@@ -1,7 +1,7 @@
 **Computer Vision & Remote Sensing**  
 **Spring 2025**  
 **T/TH: 10:00-11:50**  
-**Office Hours:  T/TH 8-10; 3:30-5**   
+**Office Hours:  T/TH 8-10; 3:30-5:30**   
 **Location: PRC 106**   
    
  
